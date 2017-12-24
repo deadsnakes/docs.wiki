@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+Deadsnakes is a project to provide more recent Python versions packaged for Ubuntu, via a PPA on Launchpad. Instructions for adding the PPA to your system can be found on [the PPA page](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa). This wiki collects additional documentation.
