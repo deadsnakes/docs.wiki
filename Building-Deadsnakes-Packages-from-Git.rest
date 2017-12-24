@@ -1,6 +1,3 @@
-Building Deadsnakes Packages from Git
-=====================================
-
 Launchpad PPAs only keep the newest version of a package (per Ubuntu release); older
 versions are simply deleted. If you need an older version of a deadsnakes package,
 you can build it from the source repository.
